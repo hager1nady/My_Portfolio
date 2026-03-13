@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hager Nady Saad - Full Stack Web Developer</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Hager</a>
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav-about">About</a></li>
+                <li><a href="#skills" data-i18n="nav-skills">Skills</a></li>
+                <li><a href="#experience" data-i18n="nav-experience">Experience</a></li>
+                <li><a href="#projects" data-i18n="nav-projects">Projects</a></li>
+                <li><a href="#education" data-i18n="nav-education">Education</a></li>
+                <li><a href="#" id="lang-toggle" class="lang-btn" title="تغيير اللغة" aria-label="Change Language"><i
+                            class="fas fa-globe"></i> <span id="lang-ind">AR</span></a></li>
+                <li><a href="#" id="theme-toggle" class="theme-btn" title="Toggle Light/Dark Mode"
+                        aria-label="Toggle Theme">☀️</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="profile-img-container">
+                <img src="images/1708967630621.jpg" alt="Hager Nady Saad" class="profile-img">
+            </div>
+            <h1 data-i18n="hero-title">Hager Nady Saad</h1>
+            <h2 class="subtitle" data-i18n="hero-subtitle">Full Stack Web Developer (React & Node.js)</h2>
+            <p class="intro" data-i18n="hero-intro">
+                I build modern, responsive, and scalable web applications with a focus on clean code and great user
+                experience.
+            </p>
+            <div class="contact-info">
+                <span data-i18n="hero-loc"><i class="fas fa-map-marker-alt"></i> Minya, Egypt</span>
+                <span><i class="fas fa-envelope"></i> hajrnady24@gmail.com</span>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/hager1nady" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/hager-nady" target="_blank"><i class="fab fa-linkedin"></i>
+                    LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about-title">About Me</h2>
+            <div class="glass-card">
+                <p data-i18n="about-p1">I am a passionate Full Stack Web Developer focused on building modern and
+                    user-friendly web
+                    applications. I started learning web development during my university studies and enhanced my skills
+                    through professional training and hands-on projects.</p>
+                <p data-i18n="about-p2">I enjoy solving problems with JavaScript and building interactive user
+                    interfaces using React. I also
+                    work on the back-end, creating RESTful APIs and managing databases.</p>
+                <p data-i18n="about-p3">I am comfortable working independently or within a team environment and have a
+                    strong interest in
+                    UI/UX design for smooth, engaging user experiences.</p>
+                <h3 class="mt-4" data-i18n="about-obj-title">✅ Career Objective</h3>
+                <p data-i18n="about-obj-p">To leverage my full-stack development skills to build innovative web
+                    applications that solve
+                    real-world problems, while continuously improving as a developer and contributing to a collaborative
+                    team environment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="glass-card">
+                    <h3 data-i18n="skills-frontend">Frontend</h3>
+                    <div class="skill-tags">
+                        <span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>Tailwind CSS</span>
+                        <span>JavaScript</span><span>TypeScript</span><span>React.js</span><span>Next.js</span>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <h3 data-i18n="skills-backend">Backend</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span><span>Express.js</span><span>REST APIs</span>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <h3 data-i18n="skills-database">Database</h3>
+                    <div class="skill-tags"><span>MongoDB</span></div>
+                </div>
+                <div class="glass-card">
+                    <h3 data-i18n="skills-tools">Tools</h3>
+                    <div class="skill-tags"><span>Git</span><span>GitHub</span><span>Figma</span></div>
+                </div>
+                <div class="glass-card" style="grid-column: 1 / -1;">
+                    <h3 data-i18n="skills-concepts">Concepts</h3>
+                    <div class="skill-tags">
+                        <span data-i18n="skills-tag1">Server-Side Rendering (SSR)</span>
+                        <span data-i18n="skills-tag2">Authentication</span>
+                        <span data-i18n="skills-tag3">Clean Code Principles</span>
+                        <span data-i18n="skills-tag4">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="exp-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item glass-card mb-4">
+                    <h3 data-i18n="exp-role">Front-End Developer Intern</h3>
+                    <h4>StockSquare</h4>
+                    <span class="timeline-date" data-i18n="exp-date">Oct 2025 – Dec 2025</span>
+                    <ul>
+                        <li data-i18n="exp-li1">Developed responsive and reusable UI components using React.js.</li>
+                        <li data-i18n="exp-li2">Integrated front-end applications with APIs.</li>
+                        <li data-i18n="exp-li3">Collaborated with back-end developers in a team-based environment.</li>
+                        <li data-i18n="exp-li4">Used Git and GitHub for version control and team collaboration.</li>
+                        <li data-i18n="exp-li5">Followed clean code practices to maintain high-quality code.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="proj-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="glass-card">
+                    <h3 data-i18n="proj1-title">1️⃣ E-Commerce Web Application</h3>
+                    <p data-i18n="proj1-desc">A responsive full-stack e-commerce application that allows users to browse
+                        products, view
+                        details, and manage a shopping cart through a modern React interface.</p>
+                    <ul>
+                        <li data-i18n="proj1-li1">Product listing and details</li>
+                        <li data-i18n="proj1-li2">Shopping cart functionality</li>
+                        <li data-i18n="proj1-li3">User authentication</li>
+                        <li data-i18n="proj1-li4">Responsive design</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+                    </div>
+                    <a href="https://github.com/hager1nady/E-commerce-app" target="_blank" class="btn"
+                        data-i18n="btn-github">View GitHub</a>
+                </div>
+                <div class="glass-card">
+                    <h3 data-i18n="proj2-title">2️⃣ Blogs Platform (Full Stack)</h3>
+                    <p data-i18n="proj2-desc">A full-stack blogging platform where users can create, edit, and manage
+                        blog posts through a
+                        modern, responsive interface.</p>
+                    <ul>
+                        <li data-i18n="proj2-li1">User authentication</li>
+                        <li data-i18n="proj2-li2">Create, edit, and delete blog posts</li>
+                        <li data-i18n="proj2-li3">REST API integration</li>
+                        <li data-i18n="proj2-li4">Responsive UI</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+                    </div>
+                    <a href="https://github.com/hager1nady/blogs-platform" target="_blank" class="btn"
+                        data-i18n="btn-github">View GitHub</a>
+                </div>
+                <div class="glass-card">
+                    <h3 data-i18n="proj3-title">3️⃣ Next Gaming Website</h3>
+                    <p data-i18n="proj3-desc">A modern gaming website built with Next.js, focusing on performance,
+                        responsiveness, and clean UI
+                        design.</p>
+                    <ul>
+                        <li data-i18n="proj3-li1">Modern responsive UI</li>
+                        <li data-i18n="proj3-li2">Fast page rendering with Next.js</li>
+                        <li data-i18n="proj3-li3">Component-based architecture</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Next.js</span><span>React.js</span><span>CSS</span>
+                    </div>
+                    <div class="project-actions" style="display: flex; gap: 10px; margin-top: 15px;">
+                        <a href="https://github.com/hager1nady/nextgaming.git" target="_blank" class="btn"
+                            data-i18n="btn-github">View GitHub</a>
+                        <a href="https://nextgaming.vercel.app/" target="_blank" class="btn btn-outline"
+                            data-i18n="btn-live">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="edu-title">Education & Certifications</h2>
+
+            <div class="two-column">
+
+                <!-- Card Column -->
+                <div class="glass-card column-wrapper">
+                    <h3 class="column-title" data-i18n="edu-col1">Education</h3>
+
+                    <div class="inner-item mb-4">
+                        <h4 data-i18n="edu-deg">B.Sc. Management Information Systems</h4>
+                        <p class="text-muted" data-i18n="edu-uni">Sadat Academy • 2023</p>
+                    </div>
+
+                    <div class="inner-item">
+                        <h4 data-i18n="edu-course">Web Development Training</h4>
+                        <p class="text-muted" data-i18n="edu-acad">Route Academy</p>
+                    </div>
+                </div>
+
+                <!-- Card Column -->
+                <div class="glass-card column-wrapper">
+                    <h3 class="column-title" data-i18n="edu-col2">Certifications & Languages</h3>
+
+                    <div class="inner-item mb-4">
+                        <h4 data-i18n="cert-title">Front-End Development Internship</h4>
+                        <p class="text-muted" data-i18n="cert-org">StockSquare • Dec 2025</p>
+                    </div>
+
+                    <div class="inner-item">
+                        <h4 data-i18n="lang-title">Languages</h4>
+                        <ul class="lang-list">
+                            <li data-i18n="lang-ar"><strong>Arabic</strong> — Native</li>
+                            <li data-i18n="lang-en"><strong>English</strong> — Conversational</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p data-i18n="footer-text">&copy; 2026 Hager Nady Saad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
